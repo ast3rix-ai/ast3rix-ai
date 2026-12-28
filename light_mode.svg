@@ -1,44 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="933" height="443" viewBox="0 0 933 443" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13px">
-<rect width="933" height="443" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="933" height="562" viewBox="0 0 933 562" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13px">
+<rect width="933" height="562" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
 <style>.key{fill:#953800;font-weight:600}.val{fill:#1f2328}.dim{fill:#a8b1bb}.title{fill:#1b7c83;font-weight:700}.link{fill:#0969da}.grn{fill:#1a7f37}.art{fill:#57606a}</style>
-<text class="art" x="22" y="56" xml:space="preserve">            .              ;;</text>
-<text class="art" x="22" y="73" xml:space="preserve">           .         ,|;.  :i+|.</text>
-<text class="art" x="22" y="90" xml:space="preserve">                  ;:;+*%*%MMMMM*|</text>
-<text class="art" x="22" y="107" xml:space="preserve">          :+     ,|i++**|i%@@@@@M+;:</text>
-<text class="art" x="22" y="124" xml:space="preserve">          ,k.    ;*Mk;:.|*k%M@k*+i:,</text>
-<text class="art" x="22" y="141" xml:space="preserve">           ++   .+k@Mkk%kk+|k@;i:.:;;    ....</text>
-<text class="art" x="22" y="158" xml:space="preserve">           ;kk; ;%M@@@@@@M%*k@*;%%|;;  ........</text>
-<text class="art" x="22" y="175" xml:space="preserve">           ,k++ ik@@@@@@@M%+MMMkkMM%: .,........</text>
-<text class="art" x="22" y="192" xml:space="preserve">           .*M* iM@@@@@@@MM%MM*M@@Mk;,,,,,,,,.....</text>
-<text class="art" x="22" y="209" xml:space="preserve">            +k |+kM@@@MMkkM@M@*+kMM|..,,,,,,,.....</text>
-<text class="art" x="22" y="226" xml:space="preserve">            |  ;|%M@@@@%*%k%*%*+*%+...,,,,,,,.....</text>
-<text class="art" x="22" y="243" xml:space="preserve">            ,   :+@@@@@@MM@MMM%+M*  ..,,,,,,,,....</text>
-<text class="art" x="22" y="260" xml:space="preserve">               ;: :%k@@@@@@@@@@@*,   ............</text>
-<text class="art" x="22" y="277" xml:space="preserve">               +*|,..,+kM@@@@@M|.      ......</text>
-<text class="art" x="22" y="294" xml:space="preserve">               +kk%i|+;,:||||;.,*;</text>
-<text class="art" x="22" y="311" xml:space="preserve">               *k@M*+M@@Mkk*|i+MM*.</text>
-<text class="art" x="22" y="328" xml:space="preserve">           ,,.%+%@@M*M@@@@@@Mk@@@k|*</text>
-<text class="art" x="22" y="345" xml:space="preserve">      .::    ,*|%MM@kM@@@@@MM@@@@Mk,</text>
-<text class="art" x="22" y="362" xml:space="preserve">   .,         :*%MkM@M@@@@@@kM@@@k</text>
-<text class="art" x="22" y="379" xml:space="preserve">.               ;kMk@@@@@@@@@@@%,</text>
-<text class="art" x="22" y="396" xml:space="preserve">                    .i+*++|i:</text>
+<text class="art" x="22" y="107" xml:space="preserve">            .              ;;</text>
+<text class="art" x="22" y="124" xml:space="preserve">           .         ,|;.  :i+|.</text>
+<text class="art" x="22" y="141" xml:space="preserve">                  ;:;+*%*%MMMMM*|</text>
+<text class="art" x="22" y="158" xml:space="preserve">          :+     ,|i++**|i%@@@@@M+;:</text>
+<text class="art" x="22" y="175" xml:space="preserve">          ,k.    ;*Mk;:.|*k%M@k*+i:,</text>
+<text class="art" x="22" y="192" xml:space="preserve">           ++   .+k@Mkk%kk+|k@;i:.:;;    ....</text>
+<text class="art" x="22" y="209" xml:space="preserve">           ;kk; ;%M@@@@@@M%*k@*;%%|;;  ........</text>
+<text class="art" x="22" y="226" xml:space="preserve">           ,k++ ik@@@@@@@M%+MMMkkMM%: .,........</text>
+<text class="art" x="22" y="243" xml:space="preserve">           .*M* iM@@@@@@@MM%MM*M@@Mk;,,,,,,,,.....</text>
+<text class="art" x="22" y="260" xml:space="preserve">            +k |+kM@@@MMkkM@M@*+kMM|..,,,,,,,.....</text>
+<text class="art" x="22" y="277" xml:space="preserve">            |  ;|%M@@@@%*%k%*%*+*%+...,,,,,,,.....</text>
+<text class="art" x="22" y="294" xml:space="preserve">            ,   :+@@@@@@MM@MMM%+M*  ..,,,,,,,,....</text>
+<text class="art" x="22" y="311" xml:space="preserve">               ;: :%k@@@@@@@@@@@*,   ............</text>
+<text class="art" x="22" y="328" xml:space="preserve">               +*|,..,+kM@@@@@M|.      ......</text>
+<text class="art" x="22" y="345" xml:space="preserve">               +kk%i|+;,:||||;.,*;</text>
+<text class="art" x="22" y="362" xml:space="preserve">               *k@M*+M@@Mkk*|i+MM*.</text>
+<text class="art" x="22" y="379" xml:space="preserve">           ,,.%+%@@M*M@@@@@@Mk@@@k|*</text>
+<text class="art" x="22" y="396" xml:space="preserve">      .::    ,*|%MM@kM@@@@@MM@@@@Mk,</text>
+<text class="art" x="22" y="413" xml:space="preserve">   .,         :*%MkM@M@@@@@@kM@@@k</text>
+<text class="art" x="22" y="430" xml:space="preserve">.               ;kMk@@@@@@@@@@@%,</text>
+<text class="art" x="22" y="447" xml:space="preserve">                    .i+*++|i:</text>
 <text x="427.59999999999997" y="39" xml:space="preserve"><tspan class="title">filip</tspan><tspan class="dim">@</tspan><tspan class="title">ast3rix-ai</tspan></text>
 <text x="427.59999999999997" y="56" xml:space="preserve"><tspan class="dim">──────────────────────────────────────────────────────────────</tspan></text>
-<text x="427.59999999999997" y="73" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">OS:</tspan><tspan class="dim"> ..................................... </tspan><tspan class="val">macOS, Linux, Web</tspan></text>
-<text x="427.59999999999997" y="90" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Host:</tspan><tspan class="dim"> .......................................... </tspan><tspan class="val">Ast3rix AI</tspan></text>
-<text x="427.59999999999997" y="107" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Kernel:</tspan><tspan class="dim"> ...................... </tspan><tspan class="val">Digital Alchemist, Vibecoder</tspan></text>
-<text x="427.59999999999997" y="124" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Uptime:</tspan><tspan class="dim"> ................ </tspan><tspan class="val">1 year, 1 month, 12 days on GitHub</tspan></text>
-<text x="427.59999999999997" y="141" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Shell:</tspan><tspan class="dim"> ........................................ </tspan><tspan class="val">Claude Code</tspan></text>
-<text x="427.59999999999997" y="158" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">IDE:</tspan><tspan class="dim"> ...................................... </tspan><tspan class="val">VS Code, Cursor</tspan></text>
-<text x="427.59999999999997" y="192" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Languages.Programming:</tspan><tspan class="dim"> ........... </tspan><tspan class="val">Python, TypeScript, Java</tspan></text>
-<text x="427.59999999999997" y="209" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Languages.Computer:</tspan><tspan class="dim"> ................. </tspan><tspan class="val">HTML, CSS, JSON, YAML</tspan></text>
-<text x="427.59999999999997" y="226" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Languages.Real:</tspan><tspan class="dim"> ........................... </tspan><tspan class="val">English, Slovak</tspan></text>
-<text x="427.59999999999997" y="260" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Software:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">AI Agents, Automation, Bots</tspan></text>
-<text x="427.59999999999997" y="277" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Hobbies.Creative:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">Web Design, Digital Alchemy</tspan></text>
-<text x="427.59999999999997" y="311" xml:space="preserve"><tspan class="dim">- </tspan><tspan class="key">Contact </tspan><tspan class="dim">───────────────────────────────────────────────────-</tspan></text>
-<text x="427.59999999999997" y="328" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Email.Business:</tspan><tspan class="dim"> .................. </tspan><tspan class="link">ronaj.business@gmail.com</tspan></text>
-<text x="427.59999999999997" y="345" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">GitHub:</tspan><tspan class="dim"> ............................. </tspan><tspan class="link">github.com/ast3rix-ai</tspan></text>
-<text x="427.59999999999997" y="379" xml:space="preserve"><tspan class="dim">- </tspan><tspan class="key">GitHub Stats </tspan><tspan class="dim">──────────────────────────────────────────────-</tspan></text>
-<text x="427.59999999999997" y="396" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Repos:</tspan><tspan class="dim"> ............................... </tspan><tspan class="grn">13 public | Gists: 3</tspan></text>
-<text x="427.59999999999997" y="413" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Followers:</tspan><tspan class="dim"> ........................... </tspan><tspan class="grn">1 | Joined: May 2025</tspan></text>
+<text x="427.59999999999997" y="73" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">OS:</tspan><tspan class="dim"> ................................. </tspan><tspan class="val">macOS, Windows, Linux</tspan></text>
+<text x="427.59999999999997" y="90" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Host:</tspan><tspan class="dim"> ................... </tspan><tspan class="val">Filip Ronaj, Bratislava, Slovakia</tspan></text>
+<text x="427.59999999999997" y="107" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Kernel:</tspan><tspan class="dim"> .......................... </tspan><tspan class="val">AI Creative Technologist</tspan></text>
+<text x="427.59999999999997" y="124" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Role:</tspan><tspan class="dim"> .................... </tspan><tspan class="val">AI Video Specialist @ TV Markíza</tspan></text>
+<text x="427.59999999999997" y="141" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Uptime:</tspan><tspan class="dim"> .......................... </tspan><tspan class="val">on GitHub since May 2025</tspan></text>
+<text x="427.59999999999997" y="158" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Shell:</tspan><tspan class="dim"> ........................................ </tspan><tspan class="val">Claude Code</tspan></text>
+<text x="427.59999999999997" y="175" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Engine:</tspan><tspan class="dim"> ........... </tspan><tspan class="val">ComfyUI, custom nodes, local generation</tspan></text>
+<text x="427.59999999999997" y="209" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Languages.Programming:</tspan><tspan class="dim"> ........... </tspan><tspan class="val">Python, TypeScript, Rust</tspan></text>
+<text x="427.59999999999997" y="226" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Languages.Computer:</tspan><tspan class="dim"> ................. </tspan><tspan class="val">HTML, CSS, JSON, YAML</tspan></text>
+<text x="427.59999999999997" y="243" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Languages.Real:</tspan><tspan class="dim"> .................... </tspan><tspan class="val">Slovak, English, Czech</tspan></text>
+<text x="427.59999999999997" y="277" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Focus.Media:</tspan><tspan class="dim"> ........... </tspan><tspan class="val">AI video, consistent AI characters</tspan></text>
+<text x="427.59999999999997" y="294" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Focus.Systems:</tspan><tspan class="dim"> ....... </tspan><tspan class="val">Multi-agent systems, MCP, automation</tspan></text>
+<text x="427.59999999999997" y="311" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Focus.Film:</tspan><tspan class="dim"> .................... </tspan><tspan class="val">Directing, camera, editing</tspan></text>
+<text x="427.59999999999997" y="345" xml:space="preserve"><tspan class="dim">- </tspan><tspan class="key">Projects </tspan><tspan class="dim">──────────────────────────────────────────────────-</tspan></text>
+<text x="427.59999999999997" y="362" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">cutword:</tspan><tspan class="dim"> ..................... </tspan><tspan class="val">Edit video by deleting words</tspan></text>
+<text x="427.59999999999997" y="379" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">afterword:</tspan><tspan class="dim"> ................... </tspan><tspan class="val">Local-first AI meeting notes</tspan></text>
+<text x="427.59999999999997" y="413" xml:space="preserve"><tspan class="dim">- </tspan><tspan class="key">Contact </tspan><tspan class="dim">───────────────────────────────────────────────────-</tspan></text>
+<text x="427.59999999999997" y="430" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Web:</tspan><tspan class="dim"> ....................................... </tspan><tspan class="link">filipronaj.com</tspan></text>
+<text x="427.59999999999997" y="447" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Email.Business:</tspan><tspan class="dim"> .................. </tspan><tspan class="link">ronaj.business@gmail.com</tspan></text>
+<text x="427.59999999999997" y="464" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">LinkedIn:</tspan><tspan class="dim"> ................... </tspan><tspan class="link">linkedin.com/in/filipronaj-ai</tspan></text>
+<text x="427.59999999999997" y="481" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">GitHub:</tspan><tspan class="dim"> ............................. </tspan><tspan class="link">github.com/ast3rix-ai</tspan></text>
+<text x="427.59999999999997" y="515" xml:space="preserve"><tspan class="dim">- </tspan><tspan class="key">GitHub Stats </tspan><tspan class="dim">──────────────────────────────────────────────-</tspan></text>
+<text x="427.59999999999997" y="532" xml:space="preserve"><tspan class="dim">. </tspan><tspan class="key">Repos:</tspan><tspan class="dim"> ................. </tspan><tspan class="grn">3 public | Gists: 3 | Followers: 2</tspan></text>
 </svg>
