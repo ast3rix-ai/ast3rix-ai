@@ -43,7 +43,7 @@ info = [
     [("filip", T), ("@", D), ("ast3rix-ai", T)],
     [("─" * INFO_W, D)],
     kv("OS", "macOS, Windows, Linux"),
-    kv("Host", "Filip Ronaj, Bratislava, Slovakia"),
+    kv("Host", "Filip Ronaj, San Francisco"),
     kv("Kernel", "AI Creative Technologist"),
     kv("Role", "AI Video Specialist @ TV Markíza"),
     kv("Uptime", "on GitHub since May 2025"),
